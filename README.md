@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi everyone, I'm OrthodoxUakari20
 
-<!--
-**OrthodoxUakari20/OrthodoxUakari20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance developer · OCaml
 
-Here are some ideas to get you started:
+> Good evening! Simplifying complicated things · Hobbyist developer · Lua ✌️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Off-screen
+
+- Loves blogging and baking
+- Weekends are for side projects and long walks
+
+### Things I build with
+
+- OCaml, TypeScript & Next.js, Bash, Kotlin & Android, Haskell
+
+### Curious about
+
+- CLI design
+- APIs
+
+### Quick intro
+
+- 💬 Ask me about debugging
+- 🔭 Currently building a weekend experiment
+
+### Spoken languages
+
+- Learning Swedish & French
